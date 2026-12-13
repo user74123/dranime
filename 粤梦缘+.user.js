@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         飄粵社+
 // @namespace    https://www.dranime.net/thread-98025-1-1.html
-// @version      3.1.3
+// @version      3.1.4
 // @description  粵水粵掂
 // @match        https://www.dranime.net/*
 // @match        https://www.dotmu.net/*
@@ -30,7 +30,7 @@
 
     function main() {
         const DOMAIN_ALIAS = `(?:dotmu\\.net|deainx\\.net|deainx\\.me|dranime\\.net)`;
-        const OLD_IMG_HEAD = `(?:https?://(?:.*\\.)?${DOMAIN_ALIAS}/)?data/attachment/`;
+        const OLD_IMG_HEAD = `(?:(?:https?://(?:.*\\.)?${DOMAIN_ALIAS}/)?data/attachment/|https?://attachment.deainx.net/)`;
 
         if (location.hash) {
             setTimeout(() => {
